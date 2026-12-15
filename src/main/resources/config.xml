@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <db.url>mongodb+srv://korsuniluha_db_user:iy24oMDstk1LvTXW@economeenginetest.pytlvpv.mongodb.net/</db.url>
+    <app.name>Economical_Engine</app.name>
+</config>
