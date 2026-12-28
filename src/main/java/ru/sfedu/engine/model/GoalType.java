@@ -1,0 +1,5 @@
+package ru.sfedu.engine.model;
+
+public enum GoalType {
+    BUILD_FINAL_BUILDING, HIRE_WORKERS, MINE_RESOURCES, UPGRADE_BUILDING, ACCUMULATED_MONEY
+}

@@ -1,5 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config>
-    <db.url>mongodb+srv://korsuniluha_db_user:iy24oMDstk1LvTXW@economeenginetest.pytlvpv.mongodb.net/</db.url>
     <app.name>Economical_Engine</app.name>
+
+    <!-- MongoDB (Docker) -->
+    <db.url>mongodb://localhost:27017</db.url>
+    <db.name>economical_db</db.name>
+    <db.collection>history</db.collection>
+
+    <!-- JDBC (Docker: postgresql или mysql) -->
+    <jdbc.platform>postgresql</jdbc.platform>
+    <jdbc.postgres.url>jdbc:postgresql://localhost:5432/economical_db</jdbc.postgres.url>
+    <jdbc.mysql.url>jdbc:mysql://localhost:3306/economical_db?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC</jdbc.mysql.url>
+    <jdbc.user>engine_user</jdbc.user>
+    <jdbc.password>engine_pass</jdbc.password>
+
+    <!-- Файловые источники данных -->
+    <csv.data.dir>data/csv</csv.data.dir>
+    <xml.data.dir>data/xml</xml.data.dir>
+    <player.csv.path>data/csv/players.csv</player.csv.path>
+    <player.xml.path>data/xml/players.xml</player.xml.path>
+
+    <!-- Коллекции (ЛР 3) -->
+    <planets>
+        <item>Земля</item>
+        <item>Сатурн</item>
+        <item>Марс</item>
+        <item>Венера</item>
+    </planets>
+
+    <months>
+        <entry key="1">Январь</entry>
+        <entry key="2">Февраль</entry>
+        <entry key="3">Март</entry>
+        <entry key="4">Апрель</entry>
+        <entry key="5">Май</entry>
+        <entry key="6">Июнь</entry>
+        <entry key="7">Июль</entry>
+        <entry key="8">Август</entry>
+        <entry key="9">Сентябрь</entry>
+        <entry key="10">Октябрь</entry>
+        <entry key="11">Ноябрь</entry>
+        <entry key="12">Декабрь</entry>
+    </months>
 </config>
