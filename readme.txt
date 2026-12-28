@@ -40,30 +40,7 @@
     -Dconfig.path.properties=/path/to/custom.properties
     -Djdbc.platform=mysql
 
-5. Примеры запуска CLI
-----------------------
-Справка по командам:
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar --help
-
-Инициализация демо-мира (в CSV / XML / PostgreSQL / MySQL):
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql init-demo
-
-Добыча ресурсов:
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql mine 1 1 IRON 20
-
-Покупка ресурсов на рынке (с пересчётом цены):
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql buy 1 1 TREE 10
-
-Строительство здания и найм работника:
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql build 1 1 MINE 200
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql worker-hire 1 1 MINER 50 2.0
-
-Просмотр активов игрока и статистики сессии:
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql assets 1
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql stats-dev 1
-    java -jar target/Economical_Engine-1.0-SNAPSHOT.jar postgresql stats-res 1
-
-5. Запуск в интерактивном режиме (один раз открыть приложение)
+5. Запуск в интерактивном режиме
 --------------------------------------------------------------
     java -jar target/Economical_Engine-1.0-SNAPSHOT.jar
 
