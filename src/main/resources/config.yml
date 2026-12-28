@@ -1,4 +1,48 @@
-db:
-  url: "mongodb+srv://korsuniluha_db_user:iy24oMDstk1LvTXW@economeenginetest.pytlvpv.mongodb.net/"
 app:
   name: "Economical_Engine"
+
+db:
+  url: "mongodb://localhost:27017"
+  name: "economical_db"
+  collection: "history"
+
+jdbc:
+  platform: "postgresql"
+  postgres:
+    url: "jdbc:postgresql://localhost:5432/economical_db"
+  mysql:
+    url: "jdbc:mysql://localhost:3306/economical_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+  user: "engine_user"
+  password: "engine_pass"
+
+csv:
+  data:
+    dir: "data/csv"
+xml:
+  data:
+    dir: "data/xml"
+player:
+  csv:
+    path: "data/csv/players.csv"
+  xml:
+    path: "data/xml/players.xml"
+
+planets:
+  - "Земля"
+  - "Сатурн"
+  - "Марс"
+  - "Венера"
+
+months:
+  1: "Январь"
+  2: "Февраль"
+  3: "Март"
+  4: "Апрель"
+  5: "Май"
+  6: "Июнь"
+  7: "Июль"
+  8: "Август"
+  9: "Сентябрь"
+  10: "Октябрь"
+  11: "Ноябрь"
+  12: "Декабрь"
