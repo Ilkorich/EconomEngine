@@ -1,0 +1,40 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: engine_mongo
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: economical_db
+    volumes:
+      - mongo_data:/data/db
+
+  postgres:
+    image: postgres:16
+    container_name: engine_postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: economical_db
+      POSTGRES_USER: engine_user
+      POSTGRES_PASSWORD: engine_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  mysql:
+    image: mysql:8.4
+    container_name: engine_mysql
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: economical_db
+      MYSQL_USER: engine_user
+      MYSQL_PASSWORD: engine_pass
+      MYSQL_ROOT_PASSWORD: root_pass
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mongo_data:
+  postgres_data:
+  mysql_data:
